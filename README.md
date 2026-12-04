@@ -1,20 +1,19 @@
-# orca-russian-language
+# Русский язык для Orca
 
-Русская локализация интерфейса [Orca](https://github.com/stablyai/orca) как плагин языка.
-Покрывает практически весь UI: меню, трей, настройки, панели, диалоги.
+Русская локализация интерфейса [Orca](https://github.com/stablyai/orca) через плагин.
+Покрывает практически весь UI: меню, трей, настройки, панели, диалоги, боты.
 
-Актуально для Orca **1.4.268**: ключи сверены с каталогом этой версии. Каталог плагина покрывает больше 80% строк интерфейса, иначе Orca не даёт выбрать язык.
+Актуально для Orca **1.4.290**: ключи сверены с каталогом этой версии.
 
 ## Установка
 
 1. Settings → Plugins → Install → вкладка **Git URL**:
-   `https://github.com/kvdecvlt/orca-russian-language.git#v1.3.2`
+   `https://github.com/kvdecvlt/orca-russian-language.git#v1.4.0`
 2. Подтверди consent-диалог.
 3. Settings → Appearance → Language → выбери `ru-RU` (`kvdecvlt.russian-language`).
-4. Полностью перезапусти Orca.
 
 Тег фиксирует проверенную версию. Если нужен всегда последний `main`, замени
-`#v1.3.2` на `#main`.
+`#v1.4.0` на `#main`.
 
 ## Установка из локальной папки
 
@@ -24,4 +23,3 @@
    (папка с `orca-plugin.json`) → **Add path**.
 2. Подтверди consent и включи плагин.
 3. Settings → Appearance → Language → выбери `ru-RU` (`kvdecvlt.russian-language`).
-4. Полностью перезапусти Orca.
